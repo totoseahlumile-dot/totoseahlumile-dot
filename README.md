@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi there 👋, I'm Ahlumile Totose
 
-<!--
-**totoseahlumile-dot/totoseahlumile-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+I'm an aspiring software developer from South Africa who is passionate about technology, programming, and problem-solving. I'm currently building my skills in web development and programming while working on personal projects to strengthen my experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+
+* JavaScript
+* Python
+* HTML & CSS
+* Bootstrap
+* Git & GitHub
+
+## 🔭 Current Projects
+
+* Responsive web development projects
+* E-commerce website designs
+* Front-end development practice projects
+
+## 👯 Looking to Collaborate On
+
+* Open-source projects
+* Web development projects
+* Beginner-friendly programming projects
+
+## 💬 Ask Me About
+
+* HTML & CSS
+* JavaScript
+* Beginner Python
+* GitHub basics
+
+## 🛠️ Technologies & Tools
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=totoseahlumile-dot\&show_icons=true\&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=totoseahlumile-dot\&layout=compact\&theme=tokyonight)
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/totoseahlumile-dot
+
+## ⚡ Fun Fact
+
+I enjoy learning new technologies and challenging myself with coding projects that help me grow as a developer.
