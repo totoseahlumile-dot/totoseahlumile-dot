@@ -2,20 +2,18 @@
 
 ## 🚀 About Me
 
-I'm an aspiring software developer from South Africa who is passionate about technology, programming, and problem-solving. I'm currently building my skills in web development and programming while working on personal projects to strengthen my experience.
+I'm an aspiring Full Stack developer from South Africa who is passionate about technology, programming, and problem-solving. I'm currently building my skills in web development and programming while working on personal projects to strengthen my experience.
 
 ## 🌱 Currently Learning
 
 * JavaScript
 * Python
 * HTML & CSS
-* Bootstrap
 * Git & GitHub
 
 ## 🔭 Current Projects
 
 * Responsive web development projects
-* E-commerce website designs
 * Front-end development practice projects
 
 ## 👯 Looking to Collaborate On
