@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 
-I'm an aspiring Full Stack developer from South Africa who is passionate about technology, programming, and problem-solving. I'm currently building my skills in web development and programming while working on personal projects to strengthen my experience.
+I'm an aspiring Full Stack developer from South Africa who is passionate about technology, programming, and problem-solving. I'm currently building my skills in web development and programming whil[...]
 
 ## 🌱 Currently Learning
 
@@ -35,6 +35,7 @@ I'm an aspiring Full Stack developer from South Africa who is passionate about t
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge\&logo=vue.js\&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 
