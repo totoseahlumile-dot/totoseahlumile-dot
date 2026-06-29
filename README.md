@@ -48,6 +48,7 @@ I'm an aspiring Full Stack developer from South Africa who is passionate about t
 ## 📫 Connect With Me
 
 * GitHub: https://github.com/totoseahlumile-dot
+* Email: totoseahlumile@gmail.com
 
 ## ⚡ Fun Fact
 
