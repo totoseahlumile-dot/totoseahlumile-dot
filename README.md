@@ -1,9 +1,7 @@
-<!-- Replace every totoseahlumile-dot below with your GitHub username -->
-
-<h1 align="center">Hey, I'm Ozzie 👋</h1>
+<h1 align="center">Hi there 👋, I'm Ahlumile Totose</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pduration=2000&duration=3500&color=58A6FF&center=true&vCenter=true&width=520&lines=Full-stack+web+developer+in+training;API+%26+Backend+Logic+Lead;Cape+Town%2C+South+Africa+%F0%9F%87%BF%F0%9F%87%A6" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pduration=2000&duration=3500&color=58A6FF&center=true&vCenter=true&width=560&lines=Aspiring+Full+Stack+Developer;API+%26+Backend+Logic+Lead;React+%7C+Node.js+%7C+WordPress;Cape+Town%2C+South+Africa+%F0%9F%87%BF%F0%9F%87%A6" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,43 +11,77 @@
 
 ---
 
-### 🌍 About me
+## 🚀 About Me
 
-- 🎓 Studying frontend and backend web development at **Life Choices Academy**, Cape Town
-- 🧑‍🏫 Intern at Life Choices Academy
-- 🛠️ API/Backend Logic Lead on the **ModernTech Solutions HR Management Portal**
-- 🌱 Currently sharpening: REST API design, authentication, cloud deployment
-- 🏡 Grew up in Samora Machel, building my way up one commit at a time
-- 🎵 Outside code: music production (FL Studio), gaming, design, reading and nature
+I'm an aspiring Full Stack developer from South Africa who is passionate about technology, programming, and problem-solving. I'm currently building my skills in web development and programming while studying frontend and backend development at **Life Choices Academy** in Cape Town, where I also intern.
 
-### 🧰 Tech stack
+## 🌟 Featured Project
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
+**ModernTech Solutions HR Management Portal** (team project, I'm the API/Backend Logic Lead)
 
-### 🚀 Featured project
-
-**ModernTech Solutions HR Management Portal** (team project)
-
-A full-stack HR management system. I led the backend:
-
-- MVC REST API with **20 resources** (Node.js, Express, MySQL)
-- Auth chain: bcrypt password hashing → JWT login → **role-based access control**
+- MVC REST API with **20 resources** built with Node.js, Express and MySQL
+- Authentication chain: bcrypt password hashing → JWT login → **role-based access control**
 - Input validation with `express-validator`, deployed on **Railway**
-- Frontend: multi-page vanilla HTML/CSS/JS portal with a login module and performance review page
+- Frontend: multi-page vanilla HTML/CSS/JS portal, including the login module and performance review page
 
-### 📊 GitHub stats
+## 🌱 Currently Learning
+
+* JavaScript (ES6+)
+* React
+* WordPress
+* Node.js, Express & MySQL
+* Python
+* HTML & CSS
+* Git & GitHub
+
+## 🔭 Current Projects
+
+* ModernTech HR Management Portal (backend API and frontend)
+* Responsive web development projects
+* Front-end development practice projects, including React and WordPress builds
+
+## 👯 Looking to Collaborate On
+
+* Open-source projects
+* Web development projects
+* Beginner-friendly programming projects
+
+## 💬 Ask Me About
+
+* HTML & CSS
+* JavaScript
+* Building REST APIs with Node.js and Express
+* Beginner Python
+* GitHub basics
+
+## 🛠️ Technologies & Tools
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**Tools & Deployment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=totoseahlumile-dot&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -60,11 +92,13 @@ A full-stack HR management system. I led the backend:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=totoseahlumile-dot&theme=tokyonight&hide_border=true" />
 </p>
 
-### 📫 Let's connect
+## 📫 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/totoseahlumile-dot"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:totoseahlumile@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<p align="center"><i>"Make it work, make it right, make it fast."</i></p>
+## ⚡ Fun Fact
+
+I enjoy learning new technologies and challenging myself with coding projects that help me grow as a developer. When I'm not coding, I'm producing music in FL Studio. 🎵
